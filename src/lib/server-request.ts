@@ -1,0 +1,14 @@
+import "server-only";
+export function isSameOrigin(request: Request) {
+  const origin = request.headers.get("origin");
+  if (!origin) return false;
+  try {
+    const parsed = new URL(origin);
+    return (
+      ["http:", "https:"].includes(parsed.protocol) &&
+      parsed.host === request.headers.get("host")
+    );
+  } catch {
+    return false;
+  }
+}

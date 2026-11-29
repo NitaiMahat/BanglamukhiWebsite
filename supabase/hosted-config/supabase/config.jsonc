@@ -1,0 +1,10 @@
+{
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  "project_id": "BanglamukhiWebsite",
+  "auth": {
+    "enable_signup": false,
+    "enable_anonymous_sign_ins": false,
+    "minimum_password_length": 12,
+    "jwt_expiry": 3600
+  }
+}

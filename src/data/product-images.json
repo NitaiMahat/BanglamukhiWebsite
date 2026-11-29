@@ -1,0 +1,603 @@
+{
+  "p1": {
+    "key": "rebar",
+    "src": "/images/steel-photo.jpg",
+    "alt": "Ribbed steel reinforcement rods",
+    "kind": "photo"
+  },
+  "p2": {
+    "key": "rebar",
+    "src": "/images/steel-photo.jpg",
+    "alt": "Ribbed steel reinforcement rods",
+    "kind": "photo"
+  },
+  "p3": {
+    "key": "rebar",
+    "src": "/images/steel-photo.jpg",
+    "alt": "Ribbed steel reinforcement rods",
+    "kind": "photo"
+  },
+  "p4": {
+    "key": "rebar",
+    "src": "/images/steel-photo.jpg",
+    "alt": "Ribbed steel reinforcement rods",
+    "kind": "photo"
+  },
+  "p5": {
+    "key": "rebar",
+    "src": "/images/steel-photo.jpg",
+    "alt": "Ribbed steel reinforcement rods",
+    "kind": "photo"
+  },
+  "p6": {
+    "key": "rebar",
+    "src": "/images/steel-photo.jpg",
+    "alt": "Ribbed steel reinforcement rods",
+    "kind": "photo"
+  },
+  "p7": {
+    "key": "rebar",
+    "src": "/images/steel-photo.jpg",
+    "alt": "Ribbed steel reinforcement rods",
+    "kind": "photo"
+  },
+  "p8": {
+    "key": "binding-wire",
+    "src": "/images/products/binding-wire-photo.webp",
+    "alt": "Coiled steel binding wire",
+    "kind": "photo",
+    "legacySrc": "/images/products/binding-wire.svg"
+  },
+  "catalog-binding-wire": {
+    "key": "binding-wire",
+    "src": "/images/products/binding-wire-photo.webp",
+    "alt": "Coiled steel binding wire",
+    "kind": "photo",
+    "legacySrc": "/images/products/binding-wire.svg"
+  },
+  "p9": {
+    "key": "cement-bags",
+    "src": "/images/products/cement-bags-photo.webp",
+    "alt": "Shivam OPC cement 50kg bag",
+    "kind": "photo",
+    "legacySrc": "/images/products/cement-bags.svg"
+  },
+  "p10": {
+    "key": "hongshi-cement",
+    "src": "/images/products/hongshi-cement-photo.webp",
+    "alt": "Hongshi OPC cement bag",
+    "kind": "photo",
+    "legacySrc": "/images/products/cement-bags.svg"
+  },
+  "p11": {
+    "key": "arghakhanchi-cement",
+    "src": "/images/products/arghakhanchi-cement-photo.webp",
+    "alt": "Arghakhanchi OPC cement bag",
+    "kind": "photo",
+    "legacySrc": "/images/products/cement-bags.svg"
+  },
+  "p12": {
+    "key": "sarbottam-cement",
+    "src": "/images/products/sarbottam-cement-photo.webp",
+    "alt": "Sarbottam PPC cement bag",
+    "kind": "photo",
+    "legacySrc": "/images/products/cement-bags.svg"
+  },
+  "p13": {
+    "key": "sona-cement",
+    "src": "/images/products/sona-cement-photo.webp",
+    "alt": "Sona Sonashree PPC cement bag",
+    "kind": "photo",
+    "legacySrc": "/images/products/cement-bags.svg"
+  },
+  "p14": {
+    "key": "cement-bags",
+    "src": "/images/products/cement-bags-photo.webp",
+    "alt": "Shivam OPC cement 50kg bag",
+    "kind": "photo",
+    "legacySrc": "/images/products/cement-bags.svg"
+  },
+  "catalog-portland-cement": {
+    "key": "cement-bags",
+    "src": "/images/products/cement-bags-photo.webp",
+    "alt": "Shivam OPC cement 50kg bag",
+    "kind": "photo",
+    "legacySrc": "/images/products/cement-bags.svg"
+  },
+  "p15": {
+    "key": "pvc-pipe",
+    "src": "/images/products/pvc-pipe-photo.webp",
+    "alt": "Grey PVC drainage pipes",
+    "kind": "photo",
+    "legacySrc": "/images/products/pvc-pipe.svg"
+  },
+  "p16": {
+    "key": "pvc-pipe",
+    "src": "/images/products/pvc-pipe-photo.webp",
+    "alt": "Grey PVC drainage pipes",
+    "kind": "photo",
+    "legacySrc": "/images/products/pvc-pipe.svg"
+  },
+  "p17": {
+    "key": "pvc-pipe",
+    "src": "/images/products/pvc-pipe-photo.webp",
+    "alt": "Grey PVC drainage pipes",
+    "kind": "photo",
+    "legacySrc": "/images/products/pvc-pipe.svg"
+  },
+  "catalog-pvc-pipes": {
+    "key": "pvc-pipe",
+    "src": "/images/products/pvc-pipe-photo.webp",
+    "alt": "Grey PVC drainage pipes",
+    "kind": "photo",
+    "legacySrc": "/images/products/pvc-pipe.svg"
+  },
+  "p18": {
+    "key": "cpvc-pipe",
+    "src": "/images/products/cpvc-pipe-photo.webp",
+    "alt": "Cream CPVC plumbing pipes",
+    "kind": "photo",
+    "legacySrc": "/images/products/cpvc-pipe.svg"
+  },
+  "p19": {
+    "key": "cpvc-pipe",
+    "src": "/images/products/cpvc-pipe-photo.webp",
+    "alt": "Cream CPVC plumbing pipes",
+    "kind": "photo",
+    "legacySrc": "/images/products/cpvc-pipe.svg"
+  },
+  "p20": {
+    "key": "hdpe-pipe",
+    "src": "/images/products/hdpe-pipe.webp",
+    "alt": "Coils of black HDPE pipe",
+    "kind": "photo"
+  },
+  "p21": {
+    "key": "hdpe-pipe",
+    "src": "/images/products/hdpe-pipe.webp",
+    "alt": "Coils of black HDPE pipe",
+    "kind": "photo"
+  },
+  "p22": {
+    "key": "ppr-pipe",
+    "src": "/images/products/ppr-pipe-photo.webp",
+    "alt": "Green PPR plumbing pipes",
+    "kind": "photo",
+    "legacySrc": "/images/products/ppr-pipe.svg"
+  },
+  "p23": {
+    "key": "ppr-pipe",
+    "src": "/images/products/ppr-pipe-photo.webp",
+    "alt": "Green PPR plumbing pipes",
+    "kind": "photo",
+    "legacySrc": "/images/products/ppr-pipe.svg"
+  },
+  "p24": {
+    "key": "steel-water-tank",
+    "src": "/images/products/steel-water-tank-photo.webp",
+    "alt": "Panchakanya stainless steel water tank",
+    "kind": "photo",
+    "legacySrc": "/images/products/steel-water-tank.svg"
+  },
+  "p25": {
+    "key": "steel-water-tank",
+    "src": "/images/products/steel-water-tank-photo.webp",
+    "alt": "Panchakanya stainless steel water tank",
+    "kind": "photo",
+    "legacySrc": "/images/products/steel-water-tank.svg"
+  },
+  "p26": {
+    "key": "plastic-water-tank",
+    "src": "/images/products/plastic-water-tank-photo.webp",
+    "alt": "Hilltake black plastic water storage tank",
+    "kind": "photo",
+    "legacySrc": "/images/products/plastic-water-tank.svg"
+  },
+  "p27": {
+    "key": "plastic-water-tank",
+    "src": "/images/products/plastic-water-tank-photo.webp",
+    "alt": "Hilltake black plastic water storage tank",
+    "kind": "photo",
+    "legacySrc": "/images/products/plastic-water-tank.svg"
+  },
+  "p28": {
+    "key": "plastic-water-tank",
+    "src": "/images/products/plastic-water-tank-photo.webp",
+    "alt": "Hilltake black plastic water storage tank",
+    "kind": "photo",
+    "legacySrc": "/images/products/plastic-water-tank.svg"
+  },
+  "p29": {
+    "key": "colour-roofing",
+    "src": "/images/products/colour-roofing-photo.webp",
+    "alt": "Blue colour-coated roofing sheets",
+    "kind": "photo",
+    "legacySrc": "/images/products/colour-roofing.svg"
+  },
+  "p30": {
+    "key": "colour-roofing",
+    "src": "/images/products/colour-roofing-photo.webp",
+    "alt": "Blue colour-coated roofing sheets",
+    "kind": "photo",
+    "legacySrc": "/images/products/colour-roofing.svg"
+  },
+  "p31": {
+    "key": "galvanized-roofing",
+    "src": "/images/products/galvanized-roofing-photo.webp",
+    "alt": "Silver galvanized corrugated roofing sheets",
+    "kind": "photo",
+    "legacySrc": "/images/products/galvanized-roofing.svg"
+  },
+  "p32": {
+    "key": "ridge-cap",
+    "src": "/images/products/ridge-cap-photo.webp",
+    "alt": "Bent metal roofing ridge cap",
+    "kind": "photo",
+    "legacySrc": "/images/products/ridge-cap.svg"
+  },
+  "p33": {
+    "key": "roofing-screw",
+    "src": "/images/products/roofing-screw-photo.webp",
+    "alt": "Hex-head self-drilling roofing screw with washer",
+    "kind": "photo",
+    "legacySrc": "/images/products/roofing-screw.svg"
+  },
+  "p34": {
+    "key": "pvc-elbow",
+    "src": "/images/products/pvc-elbow-photo.webp",
+    "alt": "Grey PVC 90-degree elbow fitting",
+    "kind": "photo",
+    "legacySrc": "/images/products/pvc-elbow.svg"
+  },
+  "p35": {
+    "key": "cpvc-elbow",
+    "src": "/images/products/cpvc-elbow-photo.webp",
+    "alt": "Cream CPVC elbow fitting",
+    "kind": "photo",
+    "legacySrc": "/images/products/cpvc-elbow.svg"
+  },
+  "p36": {
+    "key": "cpvc-tee",
+    "src": "/images/products/cpvc-tee-photo.webp",
+    "alt": "Cream CPVC tee fitting",
+    "kind": "photo",
+    "legacySrc": "/images/products/cpvc-tee.svg"
+  },
+  "p37": {
+    "key": "ball-valve",
+    "src": "/images/products/ball-valve-photo.webp",
+    "alt": "Brass ball valve with lever handle",
+    "kind": "photo",
+    "legacySrc": "/images/products/ball-valve.svg"
+  },
+  "p38": {
+    "key": "solvent-cement",
+    "src": "/images/products/solvent-cement-photo.webp",
+    "alt": "PVC solvent cement can",
+    "kind": "photo",
+    "legacySrc": "/images/products/solvent-cement.svg"
+  },
+  "p39": {
+    "key": "ptfe-tape",
+    "src": "/images/products/ptfe-tape.webp",
+    "alt": "Rolls of PTFE thread seal tape",
+    "kind": "photo"
+  },
+  "p40": {
+    "key": "nails",
+    "src": "/images/products/nails-photo.webp",
+    "alt": "Steel common nails",
+    "kind": "photo",
+    "legacySrc": "/images/products/nails.svg"
+  },
+  "p41": {
+    "key": "hammer",
+    "src": "/images/products/hammer-photo.webp",
+    "alt": "Claw hammer with wooden handle",
+    "kind": "photo",
+    "legacySrc": "/images/products/hammer.svg"
+  },
+  "p42": {
+    "key": "tape-measure",
+    "src": "/images/products/tape-measure-photo.webp",
+    "alt": "Retractable 5m tape measure",
+    "kind": "photo",
+    "legacySrc": "/images/products/tape-measure.svg"
+  },
+  "p43": {
+    "key": "pipe-wrench",
+    "src": "/images/products/pipe-wrench-photo.webp",
+    "alt": "Adjustable heavy-duty pipe wrench",
+    "kind": "photo",
+    "legacySrc": "/images/products/pipe-wrench.svg"
+  },
+  "p44": {
+    "key": "ppr-socket",
+    "src": "/images/products/ppr-socket-photo.webp",
+    "alt": "Green PPR socket coupling",
+    "kind": "photo",
+    "legacySrc": "/images/products/ppr-socket.svg"
+  },
+  "catalog-aggregates": {
+    "key": "aggregate",
+    "src": "/images/products/aggregate-photo.webp",
+    "alt": "Loose crushed stone aggregate",
+    "kind": "photo",
+    "legacySrc": "/images/products/aggregate.svg"
+  },
+  "catalog-coarse-aggregates": {
+    "key": "coarse-aggregate",
+    "src": "/images/products/coarse-aggregate-photo.webp",
+    "alt": "20mm crushed coarse aggregate",
+    "kind": "photo",
+    "legacySrc": "/images/products/aggregate.svg"
+  },
+  "catalog-bricks": {
+    "key": "bricks",
+    "src": "/images/products/bricks-photo.webp",
+    "alt": "Red clay building bricks",
+    "kind": "photo",
+    "legacySrc": "/images/products/bricks.svg"
+  },
+  "catalog-sand": {
+    "key": "sand",
+    "src": "/images/products/sand-photo.webp",
+    "alt": "Loose construction sand",
+    "kind": "photo",
+    "legacySrc": "/images/products/sand.svg"
+  },
+  "catalog-structural-steel": {
+    "key": "steel-angle",
+    "src": "/images/products/steel-angle-photo.webp",
+    "alt": "L-shaped mild steel angle section",
+    "kind": "photo",
+    "legacySrc": "/images/products/steel-angle.svg"
+  },
+  "catalog-steel-pipes": {
+    "key": "steel-pipe",
+    "src": "/images/products/steel-pipe-photo.webp",
+    "alt": "Galvanized steel pipes",
+    "kind": "photo",
+    "legacySrc": "/images/products/steel-pipe.svg"
+  },
+  "catalog-blocks": {
+    "key": "concrete-block",
+    "src": "/images/products/concrete-block-photo.webp",
+    "alt": "Hollow concrete building block",
+    "kind": "photo",
+    "legacySrc": "/images/products/concrete-block.svg"
+  },
+  "catalog-solar-water-heaters": {
+    "key": "solar-water-heater",
+    "src": "/images/products/solar-water-heater-photo.webp",
+    "alt": "Evacuated-tube solar water heater with storage tank",
+    "kind": "photo",
+    "legacySrc": "/images/products/solar-water-heater.svg"
+  },
+  "catalog-water-pumps": {
+    "key": "water-pump",
+    "src": "/images/products/water-pump-photo.webp",
+    "alt": "Domestic centrifugal water pump",
+    "kind": "photo",
+    "legacySrc": "/images/products/water-pump.svg"
+  },
+  "catalog-bathroom-products": {
+    "key": "sanitaryware",
+    "src": "/images/products/sanitaryware-photo.webp",
+    "alt": "Toilet and wash basin sanitaryware examples",
+    "kind": "photo",
+    "legacySrc": "/images/products/sanitaryware.svg"
+  },
+  "catalog-bathroom-accessories": {
+    "key": "towel-rail",
+    "src": "/images/products/towel-rail-photo.webp",
+    "alt": "Straight stainless steel towel rail",
+    "kind": "photo",
+    "legacySrc": "/images/products/towel-rail.svg"
+  },
+  "catalog-bathtubs": {
+    "key": "bathtub",
+    "src": "/images/products/bathtub-photo.webp",
+    "alt": "White freestanding bathtub",
+    "kind": "photo",
+    "legacySrc": "/images/products/bathtub.svg"
+  },
+  "catalog-taps-faucets": {
+    "key": "basin-tap",
+    "src": "/images/products/basin-tap-photo.webp",
+    "alt": "Chrome single-lever basin mixer tap",
+    "kind": "photo",
+    "legacySrc": "/images/products/basin-tap.svg"
+  },
+  "catalog-water-closets": {
+    "key": "toilet",
+    "src": "/images/products/toilet-photo.webp",
+    "alt": "White floor-mounted water closet",
+    "kind": "photo",
+    "legacySrc": "/images/products/toilet.svg"
+  },
+  "catalog-wash-basins": {
+    "key": "wash-basin",
+    "src": "/images/products/wash-basin-photo.webp",
+    "alt": "White ceramic wall-mounted wash basin",
+    "kind": "photo",
+    "legacySrc": "/images/products/wash-basin.svg"
+  },
+  "catalog-showers": {
+    "key": "shower",
+    "src": "/images/products/shower-photo.webp",
+    "alt": "Overhead circular shower head and arm",
+    "kind": "photo",
+    "legacySrc": "/images/products/shower.svg"
+  },
+  "catalog-plumbing": {
+    "key": "stop-valve",
+    "src": "/images/products/stop-valve-photo.webp",
+    "alt": "Brass stop valve with cross handle",
+    "kind": "photo",
+    "legacySrc": "/images/products/stop-valve.svg"
+  },
+  "catalog-water-purifiers": {
+    "key": "water-purifier",
+    "src": "/images/products/water-purifier-photo.webp",
+    "alt": "Domestic water purifier with storage tank",
+    "kind": "photo",
+    "legacySrc": "/images/products/water-purifier.svg"
+  },
+  "catalog-upvc": {
+    "key": "upvc-profile",
+    "src": "/images/products/upvc-profile-photo.webp",
+    "alt": "Multi-chamber UPVC profile cross-section",
+    "kind": "photo",
+    "legacySrc": "/images/products/upvc-profile.svg"
+  },
+  "catalog-aluminium-profiles": {
+    "key": "aluminium-profile",
+    "src": "/images/products/aluminium-profile-photo.webp",
+    "alt": "Hollow square aluminium profile",
+    "kind": "photo",
+    "legacySrc": "/images/products/aluminium-profile.svg"
+  },
+  "catalog-glass-hardware": {
+    "key": "glass-bracket",
+    "src": "/images/products/glass-bracket-photo.webp",
+    "alt": "Pair of metal glass shelf support brackets",
+    "kind": "photo",
+    "legacySrc": "/images/products/glass-bracket.svg"
+  },
+  "catalog-construction-chemicals": {
+    "key": "waterproofing",
+    "src": "/images/products/waterproofing-photo.webp",
+    "alt": "waterproofing admixture bottle",
+    "kind": "photo",
+    "legacySrc": "/images/products/waterproofing.svg"
+  },
+  "catalog-natural-stones": {
+    "key": "slate",
+    "src": "/images/products/slate-photo.webp",
+    "alt": "Grey natural slate tile",
+    "kind": "photo",
+    "legacySrc": "/images/products/slate.svg"
+  },
+  "catalog-tiles": {
+    "key": "ceramic-tile",
+    "src": "/images/products/ceramic-tile-photo.webp",
+    "alt": "Neutral ceramic floor tile",
+    "kind": "photo",
+    "legacySrc": "/images/products/ceramic-tile.svg"
+  },
+  "catalog-marble-tiles": {
+    "key": "marble",
+    "src": "/images/products/marble-photo.webp",
+    "alt": "Polished light marble slab with grey veining",
+    "kind": "photo",
+    "legacySrc": "/images/products/marble.svg"
+  },
+  "catalog-paints": {
+    "key": "paint",
+    "src": "/images/products/paint-photo.webp",
+    "alt": "emulsion paint pail",
+    "kind": "photo",
+    "legacySrc": "/images/products/paint.svg"
+  },
+  "catalog-plywood": {
+    "key": "plywood",
+    "src": "/images/products/plywood-photo.webp",
+    "alt": "Layered commercial plywood sheet",
+    "kind": "photo",
+    "legacySrc": "/images/products/plywood.svg"
+  },
+  "catalog-wooden-products": {
+    "key": "timber",
+    "src": "/images/products/timber-photo.webp",
+    "alt": "Stacked timber battens",
+    "kind": "photo",
+    "legacySrc": "/images/products/timber.svg"
+  },
+  "catalog-bamboo": {
+    "key": "bamboo",
+    "src": "/images/products/bamboo.webp",
+    "alt": "Construction bamboo poles",
+    "kind": "photo"
+  },
+  "catalog-equipment": {
+    "key": "rotary-hammer",
+    "src": "/images/products/rotary-hammer.webp",
+    "alt": "Corded rotary hammer drill",
+    "kind": "photo"
+  },
+  "catalog-tool-sets": {
+    "key": "tool-set",
+    "src": "/images/products/tool-set-photo.webp",
+    "alt": "Case of assorted hand tools",
+    "kind": "photo",
+    "legacySrc": "/images/products/tool-set.svg"
+  },
+  "catalog-exclusive-offers": {
+    "key": "tool-set",
+    "src": "/images/products/tool-set-photo.webp",
+    "alt": "Case of assorted hand tools",
+    "kind": "photo",
+    "legacySrc": "/images/products/tool-set.svg"
+  },
+  "catalog-home-appliances": {
+    "key": "electric-geyser",
+    "src": "/images/products/electric-geyser-photo.webp",
+    "alt": "Wall-mounted electric storage water heater",
+    "kind": "photo",
+    "legacySrc": "/images/products/electric-geyser.svg"
+  },
+  "catalog-air-purifiers": {
+    "key": "air-purifier",
+    "src": "/images/products/air-purifier-photo.webp",
+    "alt": "Portable air purifier",
+    "kind": "photo",
+    "legacySrc": "/images/products/air-purifier.svg"
+  },
+  "catalog-kitchen-appliances": {
+    "key": "induction-cooktop",
+    "src": "/images/products/induction-cooktop.webp",
+    "alt": "Countertop induction cooktop",
+    "kind": "photo"
+  },
+  "catalog-chimneys": {
+    "key": "kitchen-hood",
+    "src": "/images/products/kitchen-hood.webp",
+    "alt": "Wall-mounted kitchen extractor hood",
+    "kind": "photo"
+  },
+  "catalog-furniture": {
+    "key": "office-chair",
+    "src": "/images/products/office-chair.webp",
+    "alt": "Office utility chair",
+    "kind": "photo"
+  },
+  "catalog-home-security": {
+    "key": "security-camera",
+    "src": "/images/products/security-camera-photo.webp",
+    "alt": "Outdoor bullet-style security camera",
+    "kind": "photo",
+    "legacySrc": "/images/products/security-camera.svg"
+  },
+  "catalog-home-automation": {
+    "key": "smart-switch",
+    "src": "/images/products/smart-switch-photo.webp",
+    "alt": "Smart switch controller",
+    "kind": "photo",
+    "legacySrc": "/images/products/smart-switch.svg"
+  },
+  "catalog-electricals": {
+    "key": "copper-wire",
+    "src": "/images/products/copper-wire-photo.webp",
+    "alt": "Coiled insulated copper electrical wire",
+    "kind": "photo",
+    "legacySrc": "/images/products/copper-wire.svg"
+  },
+  "catalog-construction-services": {
+    "key": "site-planning",
+    "src": "/images/products/site-planning-photo.webp",
+    "alt": "Site engineer reviewing a construction project (reference photo)",
+    "kind": "photo",
+    "legacySrc": "/images/products/site-planning.svg"
+  }
+}

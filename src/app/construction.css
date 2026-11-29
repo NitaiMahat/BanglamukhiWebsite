@@ -1,0 +1,306 @@
+:root {
+  --green: #1256a0;
+  --deep: #102f56;
+  --gold: #82b5ed;
+  --ink: #203a57;
+  --paper: #f4f8fd;
+  --line: #d7e2ee;
+  --muted: #5b6e83;
+  --color-forest: #1256a0;
+  --color-gold: #1b69bc;
+}
+body,
+.header {
+  background: #fff;
+}
+.btn-gold {
+  background: #1666b6;
+  color: #fff;
+  border-color: #1666b6;
+}
+.btn:hover,
+.btn-gold:hover {
+  background: #104983;
+  color: #fff;
+}
+.btn-outline {
+  background: transparent;
+  color: var(--deep);
+  border-color: #a6bdd6;
+}
+.btn-outline:hover {
+  background: #e9f2fc;
+  color: var(--deep);
+}
+.nav-links a.active {
+  color: #155caa;
+}
+.nav-links a::after,
+.material-hero .hero-eyebrow > span {
+  background: #1b69bc;
+}
+.material-hero {
+  background: #fff;
+}
+.material-hero h1 em {
+  color: #1b69bc;
+}
+.hero-workspace {
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: clamp(30px, 5vw, 72px);
+  padding-block: 42px 50px;
+}
+.material-console {
+  border-color: #cfdfef;
+  box-shadow: 9px 9px 0 #edf4fc;
+}
+.material-console::before {
+  border-color: #1b69bc;
+}
+.preview-notice {
+  background: #eef5fd;
+  border-color: #d5e4f5;
+}
+.mobile-assistance a:last-child,
+.skip-link {
+  color: #fff;
+}
+.mobile-assistance a:last-child,
+.skip-link {
+  background: #1256a0;
+}
+.negotiation-wrap .eyebrow {
+  color: #a4cafa;
+}
+.construction-scene {
+  border-bottom: 1px solid var(--line);
+}
+.building-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 620 / 360;
+}
+.build-layer {
+  opacity: 0;
+  transform: translateY(-8px);
+  pointer-events: none;
+}
+.build-layer.is-built {
+  opacity: 1;
+  transform: translateY(0);
+}
+.frame-ghost {
+  opacity: 0.15;
+}
+.construction-scene[data-stage="2"] .foundation-rebar {
+  opacity: 0;
+}
+.material-console .console-label {
+  padding-block: 10px;
+  font-size: 0.625rem;
+}
+.material-console #material-panel {
+  position: relative;
+}
+.material-console .material-image {
+  position: absolute;
+  width: 66px;
+  top: 16px;
+  left: 18px;
+}
+.material-console .material-image .photo {
+  height: 78px;
+}
+.material-console .material-console-info {
+  padding: 14px 18px 14px 99px;
+  min-height: 112px;
+  gap: 12px;
+}
+.material-console .material-console-info h2 {
+  font-size: 0.875rem;
+}
+.material-console .console-brand {
+  font-size: 0.5625rem;
+}
+.material-console .material-console-info p {
+  font-size: 0.6875rem;
+}
+.material-console .console-price {
+  padding-left: 12px;
+}
+.material-console .console-price strong {
+  font-size: 1.3rem;
+}
+.material-console .console-price span {
+  font-size: 0.625rem;
+}
+.material-console .console-action {
+  min-height: 44px;
+  padding-block: 9px;
+  font-size: 0.8125rem;
+}
+.material-console .console-footnote {
+  font-size: 0.75rem;
+  padding-block: 7px;
+}
+.sample-image-label {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 4px 10px;
+  background: #f7fafced;
+  border-top: 1px solid #d9e4ef;
+  font-size: 0.625rem;
+  line-height: 1.5;
+  color: #45617d;
+  pointer-events: none;
+}
+.product-card-photo > .photo.contain img {
+  padding: 0;
+}
+.product-visual .quick-view-button {
+  bottom: 33px;
+}
+.sample-image-description a {
+  color: #1256a0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.image-credits-intro {
+  max-width: 800px;
+  margin-bottom: 36px;
+}
+.image-credits-intro h2 {
+  font-size: 1.7rem;
+  margin-bottom: 15px;
+}
+.image-credits-intro p + p {
+  margin-top: 14px;
+}
+.image-credit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  margin-bottom: 50px;
+}
+.image-credit-entry {
+  min-width: 0;
+  scroll-margin-top: 30px;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+.image-credit-preview {
+  position: relative;
+  height: 190px;
+  background: #f4f8fc;
+  margin-bottom: 16px;
+}
+.image-credit-preview img {
+  object-fit: contain;
+}
+.image-credit-entry p {
+  margin-top: 8px;
+  font-size: 0.8125rem;
+  overflow-wrap: anywhere;
+}
+.image-credit-entry a {
+  color: #1256a0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 1000px) {
+  .image-credit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 650px) {
+  .image-credit-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .build-layer {
+    transition:
+      opacity 0.3s ease-out,
+      transform 0.3s ease-out;
+  }
+  .construction-scene[data-playing="true"] .worker-arm {
+    animation: worker-build 0.7s ease-in-out infinite alternate;
+    transform-box: fill-box;
+    transform-origin: 0 0;
+  }
+  .construction-scene[data-playing="true"] .crane-load {
+    animation: lift-material 1.8s ease-in-out infinite alternate;
+  }
+  @keyframes worker-build {
+    to {
+      transform: rotate(-13deg);
+    }
+  }
+  @keyframes lift-material {
+    to {
+      transform: translateY(13px);
+    }
+  }
+}
+@media (max-width: 1100px) and (min-width: 651px) {
+  .hero-workspace {
+    gap: 28px;
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+  .material-console .material-console-info {
+    grid-template-columns: 1fr;
+    gap: 7px;
+    min-height: 129px;
+  }
+  .material-console .console-price {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    text-align: left;
+    padding: 0;
+    border: 0;
+    gap: 5px;
+  }
+  .material-console .console-price strong {
+    font-size: 1.15rem;
+  }
+}
+@media (max-width: 650px) {
+  .hero-workspace {
+    grid-template-columns: 1fr;
+    padding-block: 30px 36px;
+    gap: 30px;
+  }
+  .material-console {
+    box-shadow: 5px 5px 0 #edf4fc;
+  }
+  .material-console .material-image {
+    width: 47px;
+    left: 12px;
+  }
+  .material-console .material-image .photo {
+    height: 65px;
+  }
+  .material-console .material-console-info {
+    padding-left: 70px;
+    padding-right: 12px;
+    gap: 8px;
+  }
+  .material-console .console-price {
+    padding-left: 8px;
+  }
+  .material-console .console-price strong {
+    font-size: 1.05rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .build-layer,
+  .worker-arm,
+  .crane-load {
+    transition: none !important;
+    animation: none !important;
+  }
+}
